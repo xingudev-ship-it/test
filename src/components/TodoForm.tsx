@@ -159,8 +159,8 @@ export const TodoForm = ({ isOpen, onClose, onSubmit, editingTodo }: TodoFormPro
                   `}
                   style={{ 
                     backgroundColor: f.color + '40',
-                    ringColor: f.color,
-                  }}
+                    '--tw-ring-color': f.color,
+                  } as React.CSSProperties}
                 >
                   {f.icon} {f.name}
                 </button>
